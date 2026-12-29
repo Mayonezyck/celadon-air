@@ -1,0 +1,2 @@
+64820d23ec209e41db3ecd4b687c3a8dbff66b5e3e35c9b41b555d89ee737b9b  Celadon-Air-1.0.0.zip
+38374012df7422c1af4b6f57bc111e8fb2aa7300ccf32b2a18ede3544464f81c  Setup-Guide.pdf

@@ -1,19 +1,47 @@
 # Celadon Air · 雨过天青
 
+[中文介绍与安装](README.zh-CN.md) · [Download the full skin for free](Celadon-Air-1.0.0.zip?raw=true) · [Illustrated guide](Setup-Guide.pdf)
+
 I wanted a green Pinyin bar with rounded corners. Somewhere along the way I ended up with a lake.
 
-The first time I put the mountains inside the bar, the peaks barely cleared the words. I took the border off, let the hills stick up a little, and left a few ripples hanging below. That became **Floating**. I kept the original **Framed** version too.
+![The sun sets and the moon rises over a small lake beside the Fcitx 5 candidate row](Air-Timelapse.webp)
 
-My favorite setting is **Floating, Auto, Slow**. Most of the time I pick a word and the lake is gone. When I stop to think, I can see the light move on the water.
+*That’s a whole day in 12 seconds. On your desktop the sky follows the clock.*
 
-Celadon Air is a free set of six light and dark themes for Fcitx 5 Classic UI. I tested the optional animation on Ubuntu 24.04 with GNOME on X11.
+The first time I put the mountains inside the bar, the peaks barely cleared the words. I took the border off, let the hills stick up a little, and left a few ripples hanging below. That became **Floating**.
 
-## 雨过天青
+I kept **Framed** too. If you like everything tucked into one tidy row, it looks like this.
 
-我本来只想把拼音候选框换成青瓷绿，再把四个角磨圆。后来，右边那点空地方让我画成了一片湖。
+![The same landscape inside the rounded candidate bar](Framed-Timelapse.gif)
 
-一开始，山和水都得挤在框里，山尖刚刚高过那排字。索性把框去了，让山往上长一点，下面再留几道水纹。这就是「悬浮无框」。原来那版我也舍不得删，喜欢规规矩矩一小条的话，可以用「经典画框」。
+## Try it
 
-我平时把时辰设成「自动」，节奏调到「舒缓」。打得快，一眨眼山水就收起来了。偶尔停下来想想该用哪个字，才看得清湖面上的光在动。
+The ZIP includes all six light and dark skins, the animation helper, its Python source and an uninstaller. You can [watch the short film](Celadon-Air-Showcase.mp4?raw=true) before installing anything.
 
-六款深浅色皮肤和动画程序都免费。测试环境是 Ubuntu 24.04、GNOME X11 和 Fcitx 5 经典用户界面。
+I tested animation on **Ubuntu 24.04, GNOME on X11 and Fcitx 5 Classic UI**. You’ll need a working input method such as Pinyin. The [guide](Setup-Guide.pdf) covers missing packages and first-time setup. On Wayland, try the still themes. Apps that draw their own word list may ignore the skin.
+
+Extract the whole ZIP. In the folder containing `install.sh`, open Terminal and run this as your regular user.
+
+```sh
+bash install.sh --check
+```
+
+If it says **Ready to install**, run the installer.
+
+```sh
+bash install.sh
+```
+
+Full setup changes the Classic UI appearance and starts a small local drawing app at login. It only draws while the word list is open. It doesn’t read keystrokes or send anything to a server.
+
+Press Super and search for **Celadon**. My pick is **Floating, Auto, Slow**. For a quick look, choose Dusk and type `qingci` in Pinyin. Pause before you hit Space and watch the light under the sun.
+
+## Still themes only
+
+Skip both commands above and run `bash install.sh --themes-only`. In **Fcitx 5 Configuration → Addons → Classic User Interface**, pick your light and dark themes. I’d try Mist and Moon first.
+
+## Going back
+
+Keep the extracted folder. Close Celadon’s settings and leave Fcitx running. If you chose themes only, first switch both themes away from Celadon. From the original folder, run `bash uninstall.sh`.
+
+[File checksums](SHA256SUMS.txt) · [简体中文](README.zh-CN.md)
